@@ -1,0 +1,20 @@
+{
+  "factor_set_version": "DEMO-ONLY-2026.1",
+  "factor_set_source": "Illustrative testing data; replace with official factor source and citation.",
+  "factors": {
+    "demo_grid_electricity": {
+      "activity_unit": "kWh",
+      "factor": 0.7,
+      "factor_unit": "kg CO2e/kWh",
+      "scope": "2",
+      "source": "Illustrative placeholder only"
+    },
+    "demo_diesel": {
+      "activity_unit": "litre",
+      "factor": 2.68,
+      "factor_unit": "kg CO2e/litre",
+      "scope": "1",
+      "source": "Illustrative placeholder only"
+    }
+  }
+}

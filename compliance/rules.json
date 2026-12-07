@@ -1,0 +1,29 @@
+{
+  "rules_version": "BASIC-DISCLOSURE-0.1",
+  "rules": [
+    {
+      "id": "DISC-S1",
+      "metric": "scope_1_emissions",
+      "description": "Scope 1 emissions disclosure present",
+      "severity": "review"
+    },
+    {
+      "id": "DISC-S2",
+      "metric": "scope_2_emissions",
+      "description": "Scope 2 emissions disclosure present",
+      "severity": "review"
+    },
+    {
+      "id": "DISC-S3",
+      "metric": "scope_3_emissions",
+      "description": "Scope 3 emissions disclosure present",
+      "severity": "review"
+    },
+    {
+      "id": "DISC-WASTE",
+      "metric": "total_waste_generated",
+      "description": "Total waste generated disclosure present",
+      "severity": "review"
+    }
+  ]
+}
