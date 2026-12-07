@@ -164,7 +164,7 @@ ESG-IntelliAI/
 Clone the repository:
 
 ```powershell
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Dermika08/ESG-IntelliAI.git
 cd ESG-IntelliAI
 ```
 
