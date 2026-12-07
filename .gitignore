@@ -10,3 +10,4 @@ data/processed/*
 data/esg_intelliai.db
 logs/*
 !logs/.gitkeep
+*_backup.py
